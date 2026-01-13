@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Studio </title>
+    <link rel="icon" href="./assets/gymIcon.jpg">
+    <style>
+        *{
+    margin: 0;padding: 0;box-sizing: border-box;
+}
+.outerContainer{
+    height:100vh;
+    width:100vw;
+    background-image: url('./assets/background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+.dimBox{
+        height:100vh;
+    width:100vw;
+    background-color: black;
+    opacity: 0.7;
+    position: absolute;
+    z-index:1;
+    top:0px;
+}
+nav{
+    position: relative;
+    z-index: 5;
+    display: flex;
+    /* border: 1px solid red; */
+    height:60px;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgba(211, 202, 202, 0.256);
+}
+.links>a{
+    text-decoration: none;
+    color: white;
+}
+.links{
+    display: flex;
+    gap:30px;
+}
+.logo span{
+    color: orangered;
+}
+    </style>
+</head>
+<body>
+   <div class="outerContainer">
+     <nav>
+        <div class="logo">
+         TRAINING <span>STUDIO</span>
+        </div>
+        <div class="links">
+            <a href="">HOME</a>
+            <a href="">ABOUT</a>
+            <a href="">CLASSES</a>
+            <a href="">SCHEDULE</a>
+            <a href="">CONTACT</a>
+        </div>
+        <div class="signUp">
+            SignUp
+        </div>
+     </nav>
+
+
+
+    <div class="dimBox"></div>
+   </div>
+   
+</body>
+</html>
